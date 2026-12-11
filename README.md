@@ -1,43 +1,39 @@
-# 👋 Olá, eu sou o Thiago!
+Olá, eu sou o Thiago 👋
 
-💻 Desenvolvedor Back-End especializado em **C# .NET, APIs REST, SQL Server, Angular e Vue.js**, apaixonado por criar soluções escaláveis, seguras e de alta performance.  
-🎯 Sempre buscando aplicar **boas práticas, princípios SOLID** e arquiteturas modernas como **DDD** e **Clean Architecture**.  
+[Mostrar imagem](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1200&color=512BD4&center=true&vCenter=true&width=560&lines=Software+Engineer+%40+XP+Inc.;Back-end+C%23+%2F+.NET;Microsservi%C3%A7os+%7C+DDD+%7C+Event-Driven;Founder+%40+altroCRM)
 
----
+Engenheiro de software back-end focado em C#/.NET e sistemas distribuídos.
+Construo microsserviços orientados a eventos para o mercado financeiro: bem testados, observáveis e prontos para escalar.
 
-## 🚀 Sobre mim
-- 🔹 Apaixonado por desenvolvimento de software e resolução de problemas.  
-- 🔹 Sempre estudando e me atualizando sobre novas tecnologias e padrões de arquitetura.  
-- 🔹 Experiência com integrações, microsserviços e APIs de alto desempenho.  
-- 🔹 Familiaridade com cloud computing (Azure e AWS).  
-- 🔹 Foco em entregar código limpo, testável e de fácil manutenção.  
+🧭 Sobre mim
+💼 Software Engineer na XP Inc., no time de Consórcio
+🎓 MBA em Engenharia de Software Moderna (Arquitetura, Plataformas & IA) na FIAP, em andamento
+🏢 Antes: Avanade (consultoria enterprise no ecossistema Microsoft) e Newbacon (ad tech)
+🤖 Explorando agentes de IA e automações com LLMs
+⚙️ Como eu trabalho
+Arquitetura que aguenta crescer: microsserviços com DDD, arquitetura hexagonal, Clean Architecture e CQRS.
+Consistência em sistemas distribuídos: mensageria com Kafka e padrões como Outbox, Saga e Event Sourcing.
+Qualidade como requisito, não como etapa: cobertura de testes acima de 90%, testes de mutação com Stryker, testes de contrato e testes de carga com k6.
+Sistemas observáveis: logs estruturados e métricas com Serilog, Application Insights, Grafana e ELK.
+Segurança por padrão: APIs protegidas com JWT, OAuth2 e OpenID Connect.
+🛠️ Stack
 
----
+Mostrar imagem
 
-## 🛠️ Tecnologias & Ferramentas
+Área	Tecnologias
+Back-end	C# · .NET (do Framework 4.7 ao .NET atual) · ASP.NET Core Web API · Worker Services · Entity Framework Core · Dapper · Swagger/OpenAPI · Python
+Arquitetura	Microsserviços · DDD · Hexagonal · Clean Architecture · CQRS/MediatR · SOLID
+Mensageria	Kafka · Outbox · Saga · Event Sourcing
+Dados & cache	SQL Server · PostgreSQL · MongoDB · Redis · Elasticsearch
+Testes & qualidade	xUnit · NUnit · Moq · FluentAssertions · Testcontainers · Stryker · k6 · SonarQube
+Cloud & DevOps	Azure · AWS · Docker · Kubernetes
+Observabilidade	Serilog · Application Insights · Grafana · ELK
+Segurança	JWT · OAuth2 · OpenID Connect
+Front-end	Angular · Vue.js · JavaScript · HTML · CSS
+📫 Vamos conversar?
 
-### **Linguagens e Back-End**
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-68217A?style=for-the-badge)
-![Dapper](https://img.shields.io/badge/Dapper-007ACC?style=for-the-badge)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+Bora trocar ideia sobre arquitetura .NET, sistemas distribuídos ou algum projeto?
 
-### **Front-End**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
+LinkedIn E-mail
 
-### **DevOps & Cloud**
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
----
-
-📫 **Vamos nos conectar?**  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thiago-moura-1b6565268)  
-[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiagoasmoura1@gmail.com)  
+🌐 altrocrm.com.br · ✉️ thiagoasmoura1@gmail.com
