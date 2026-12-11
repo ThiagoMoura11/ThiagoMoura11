@@ -1,7 +1,5 @@
 Olá, eu sou o Thiago 👋
 
-[Mostrar imagem](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1200&color=512BD4&center=true&vCenter=true&width=560&lines=Software+Engineer+%40+XP+Inc.;Back-end+C%23+%2F+.NET;Microsservi%C3%A7os+%7C+DDD+%7C+Event-Driven;Founder+%40+altroCRM)
-
 Engenheiro de software back-end focado em C#/.NET e sistemas distribuídos.
 Construo microsserviços orientados a eventos para o mercado financeiro: bem testados, observáveis e prontos para escalar.
 
@@ -32,8 +30,4 @@ Segurança	JWT · OAuth2 · OpenID Connect
 Front-end	Angular · Vue.js · JavaScript · HTML · CSS
 📫 Vamos conversar?
 
-Bora trocar ideia sobre arquitetura .NET, sistemas distribuídos ou algum projeto?
-
-LinkedIn E-mail
-
-🌐 altrocrm.com.br · ✉️ thiagoasmoura1@gmail.com
+linkedin: https://www.linkedin.com/in/thiago-moura-1b6565268/
